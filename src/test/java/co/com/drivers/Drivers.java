@@ -7,7 +7,7 @@ import java.util.concurrent.TimeUnit;
 
 public class Drivers {
     private static WebDriver driver;
-    private static String driverpath = "";
+    private static String driverpath = "/Users/cristianmauricioblandon/Documents/proyectos/librerias/chromedriver";
 
     public static WebDriver web() {
         System.setProperty("webdriver.chrome.driver", driverpath);

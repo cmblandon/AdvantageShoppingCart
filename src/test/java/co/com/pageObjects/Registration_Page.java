@@ -57,12 +57,12 @@ public class Registration_Page extends BasePage {
     //Fill ACCOUNT DETAILS
     public void setUserName() {
         waitForElementToAppear(By.name("usernameRegisterPage"));
-        this.userName.sendKeys(GenerateRamdomString.userName(1));
+        this.userName.sendKeys(GenerateRamdomString.userName(5));
     }
 
     public void setUserEmail() {
         waitForElementToAppear(By.name("emailRegisterPage"));
-        this.userEmail.sendKeys(GenerateRamdomString.randomAlphaNumeric(1));
+        this.userEmail.sendKeys(GenerateRamdomString.randomAlphaNumeric(5));
     }
 
     public void setUserPassword(String password) {

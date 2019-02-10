@@ -38,8 +38,19 @@ public class UserRegistrationSteps extends Drivers {
         List<Map<String, String>> data = arg1.asMaps(String.class, String.class);
         int num = data.size();
         for (int i = 0; i<= num -1; i++) {
-            registration_page.setUserName(data.get(i).get("username"));
-
+            registration_page.setUserName();
+            registration_page.setUserEmail();
+            registration_page.setUserPassword(data.get(i).get("password"));
+            registration_page.setConfirmPassword(data.get(i).get("confirmPassword"));
+            registration_page.setFirst_name(data.get(i).get("first_name"));
+            registration_page.setLastName(data.get(i).get("last_name"));
+            registration_page.setPhoneNumber(data.get(i).get("phone_number"));
+            registration_page.setCountry(data.get(i).get("country"));
+            registration_page.setCity(data.get(i).get("city"));
+            registration_page.setAddress(data.get(i).get("address"));
+            registration_page.setProvince(data.get(i).get("region"));
+            registration_page.setPostalCode(data.get(i).get("postal_code"));
+            registration_page.setTermsAndConditions();
         }
     }
 

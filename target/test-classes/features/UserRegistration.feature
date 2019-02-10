@@ -7,7 +7,8 @@ Feature: crear usuario
   Scenario: crear usuario
     Given El usuario ingresa a la opcion registro
     When Ingresa todos los campos del formulario
-      | username | email             | password | confirmPassword | first_name | last_name |
-      | cblandon | cristian@test.com | Qwer1234 | Qwer1234        | Cristian   | Blandon   |
+      | password | confirmPassword | first_name | last_name | phone_number | country  | city     | address | region    | postal_code |
+      | Qwer1234 | Qwer1234        | Cristian   | Blandon   | 30012345     | colombia | medellin | bello   | antioquia | 050022      |
+
     And Presiona el boton REGISTER
     Then Se crea el nuevo usuario

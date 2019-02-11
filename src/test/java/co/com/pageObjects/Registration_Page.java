@@ -1,10 +1,11 @@
 package co.com.pageObjects;
 
-import co.com.utils.GenerateRamdomString;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+
+import static co.com.utils.GenerateRamdomString.*;
 
 public class Registration_Page extends BasePage {
 
@@ -57,12 +58,12 @@ public class Registration_Page extends BasePage {
     //Fill ACCOUNT DETAILS
     public void setUserName() {
         waitForElementToAppear(By.name("usernameRegisterPage"));
-        this.userName.sendKeys(GenerateRamdomString.userName(5));
+        this.userName.sendKeys(randomUserName(5));
     }
-
+s
     public void setUserEmail() {
         waitForElementToAppear(By.name("emailRegisterPage"));
-        this.userEmail.sendKeys(GenerateRamdomString.randomAlphaNumeric(5));
+        this.userEmail.sendKeys(randomEmail(5));
     }
 
     public void setUserPassword(String password) {

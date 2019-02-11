@@ -3,7 +3,7 @@ package co.com.utils;
 public class GenerateRamdomString {
     private static final String ALPHA_NUMERIC_STRING = ("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789").toLowerCase();
 
-    public static String randomAlphaNumeric(int count) {
+    public static String randomEmail(int count) {
         StringBuilder builder = new StringBuilder();
         while (count-- != 0) {
             int character = (int) (Math.random() * ALPHA_NUMERIC_STRING.length());
@@ -12,7 +12,7 @@ public class GenerateRamdomString {
         return builder.toString() + "@test.com";
     }
 
-    public static String userName(int count) {
+    public static String randomUserName(int count) {
         StringBuilder builder = new StringBuilder();
         while (count-- != 0) {
             int character = (int) (Math.random() * ALPHA_NUMERIC_STRING.length());
